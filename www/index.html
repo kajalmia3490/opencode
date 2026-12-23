@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>OpenCode Mobile</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong>OpenCode Mobile</strong>
+  <button id="settingsBtn" type="button">⚙️ API</button>
+</header>
+
+<section id="settings" hidden>
+  <label>API URL <input id="baseUrl" value="https://api.openai.com/v1" inputmode="url"></label>
+  <label>Model <input id="model" value="gpt-4o-mini"></label>
+  <label>API Key <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off"></label>
+  <button id="saveBtn" type="button">Save</button>
+  <p class="hint">Key phone-ei localStorage-e thake. Onno OpenAI-compatible API hole URL/Model bodle din.</p>
+</section>
+
+<main id="messages">
+  <div class="msg bot">Hi! Ja korte chao lekho — code, lekha, plan, hisab — ami ready kore dibo. Prothombar ⚙️ API te giye API Key save koro.</div>
+</main>
+
+<footer>
+  <div id="chips">
+    <button type="button">Python-e ekta calculator code banao</button>
+    <button type="button">Ekta professional email lekho</button>
+    <button type="button">Amar kajer daily plan banao</button>
+  </div>
+  <form id="form">
+    <input id="input" placeholder="Ja korte chao lekho..." autocomplete="off">
+    <button type="submit">➤</button>
+  </form>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
